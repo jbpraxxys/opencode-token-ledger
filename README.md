@@ -18,6 +18,7 @@ This is a **file-based TUI plugin** — it doesn't appear in <kbd>Ctrl</kbd>+<kb
 ```sh
 git clone git@github.com:jbpraxxys/opencode-token-ledger.git ~/opencode-token-ledger
 cd ~/opencode-token-ledger && npm install
+```
 
 ### 2. Add to tui.json
 
